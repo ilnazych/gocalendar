@@ -1,6 +1,5 @@
 module github.com/ilnazych/calendar
 
-
 go 1.24.5
 
 require (
