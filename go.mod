@@ -1,4 +1,4 @@
-module github.com/ilnazych/calendar
+module github.com/ilnazych/gocalendar
 
 go 1.24.5
 
