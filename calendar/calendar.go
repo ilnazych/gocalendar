@@ -5,9 +5,9 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/ilnazych/calendar/events"
-	"github.com/ilnazych/calendar/priority"
-	"github.com/ilnazych/calendar/storage"
+	"github.com/ilnazych/gocalendar/events"
+	"github.com/ilnazych/gocalendar/priority"
+	"github.com/ilnazych/gocalendar/storage"
 )
 
 type Calendar struct {

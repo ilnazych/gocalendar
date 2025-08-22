@@ -6,8 +6,8 @@ import (
 
 	"github.com/araddon/dateparse"
 	"github.com/google/uuid"
-	"github.com/ilnazych/calendar/priority"
-	"github.com/ilnazych/calendar/reminder"
+	"github.com/ilnazych/gocalendar/priority"
+	"github.com/ilnazych/gocalendar/reminder"
 )
 
 type Event struct {

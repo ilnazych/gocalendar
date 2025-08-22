@@ -9,9 +9,9 @@ import (
 
 	"github.com/c-bata/go-prompt"
 	"github.com/google/shlex"
-	"github.com/ilnazych/calendar/calendar"
-	"github.com/ilnazych/calendar/logger"
-	"github.com/ilnazych/calendar/priority"
+	"github.com/ilnazych/gocalendar/calendar"
+	"github.com/ilnazych/gocalendar/logger"
+	"github.com/ilnazych/gocalendar/priority"
 )
 
 var mu sync.Mutex

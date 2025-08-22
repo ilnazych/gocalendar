@@ -1,9 +1,9 @@
 package main
 
 import (
-	"github.com/ilnazych/calendar/calendar"
-	"github.com/ilnazych/calendar/cmd"
-	"github.com/ilnazych/calendar/storage"
+	"github.com/ilnazych/gocalendar/calendar"
+	"github.com/ilnazych/gocalendar/cmd"
+	"github.com/ilnazych/gocalendar/storage"
 )
 
 func main() {
